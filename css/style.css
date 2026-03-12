@@ -45,6 +45,8 @@ body { font-family: 'Lato', system-ui, -apple-system, Segoe UI, Roboto, Arial, s
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
 .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .cards-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.cards-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.hidden { position: absolute; left: -9999px; }
 .card { background: var(--card); border-radius: 12px; padding: 20px; box-shadow: 0 6px 20px rgba(0,0,0,.06); }
 .card.service .icon { width: 56px; height: 56px; margin-bottom: 10px; }
 
@@ -79,6 +81,7 @@ body { font-family: 'Lato', system-ui, -apple-system, Segoe UI, Roboto, Arial, s
   .grid-2 { grid-template-columns: 1fr; }
   .cards-3 { grid-template-columns: 1fr; }
   .cards-2 { grid-template-columns: 1fr; }
+  .cards-4 { grid-template-columns: 1fr; }
   .nav { display: none; position: absolute; top: 64px; right: 0; background: var(--navy); padding: 12px 16px; border-bottom-left-radius: 12px; }
   .nav a { display: block; margin: 8px 0; }
   .nav-toggle { display: inline-block; }
